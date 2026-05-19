@@ -1,0 +1,37 @@
+{
+  "mode": "full_case",
+  "name": "完整用例模板",
+  "headers": [
+    "模块",
+    "功能点",
+    "用例标题",
+    "前置条件",
+    "测试步骤",
+    "预期结果",
+    "用例类型",
+    "优先级"
+  ],
+  "column_widths": {
+    "模块": 15,
+    "功能点": 20,
+    "用例标题": 30,
+    "前置条件": 25,
+    "测试步骤": 40,
+    "预期结果": 40,
+    "用例类型": 12,
+    "优先级": 8
+  },
+  "priority_values": ["P0", "P1", "P2", "P3"],
+  "case_types": ["冒烟用例", "功能用例"],
+  "style": {
+    "header_font": "微软雅黑",
+    "header_size": 11,
+    "header_bold": true,
+    "header_color": "FFFFFF",
+    "header_bg": "4472C4",
+    "body_font": "微软雅黑",
+    "body_size": 10,
+    "border": true,
+    "row_height": 25
+  }
+}

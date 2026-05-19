@@ -1,0 +1,31 @@
+{
+  "mode": "test_point",
+  "name": "测试点模板",
+  "headers": [
+    "模块",
+    "功能点",
+    "测试点描述",
+    "对应方法",
+    "优先级"
+  ],
+  "column_widths": {
+    "模块": 15,
+    "功能点": 25,
+    "测试点描述": 45,
+    "对应方法": 18,
+    "优先级": 8
+  },
+  "priority_values": ["P0", "P1", "P2", "P3"],
+  "methods": ["等价类划分", "边界值分析", "场景法", "判定表", "状态迁移", "正交实验", "错误推测"],
+  "style": {
+    "header_font": "微软雅黑",
+    "header_size": 11,
+    "header_bold": true,
+    "header_color": "FFFFFF",
+    "header_bg": "548235",
+    "body_font": "微软雅黑",
+    "body_size": 10,
+    "border": true,
+    "row_height": 22
+  }
+}
